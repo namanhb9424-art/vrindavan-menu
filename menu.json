@@ -1,0 +1,480 @@
+{
+ "restaurant": "Vrindavan",
+ "dates": "31 December and 1 January",
+ "priceNote": "Pure veg · Dine-in and parcel prices",
+ "phone": "[YOUR PHONE NUMBER]",
+ "sections": [
+  {
+   "title": "Thali and dal baati",
+   "items": [
+    {
+     "name": "Vrindavan’s Thali",
+     "price": 210,
+     "note": "Dal, sabji, paneer, raita, rice, 4 chapati, sweet dish (limited)",
+     "dine": 230
+    },
+    {
+     "name": "Dal Baati",
+     "price": 210,
+     "note": "Dal, kadhi, bharta, rice, 4 baati, 1 laddoo (limited)",
+     "dine": 230
+    }
+   ]
+  },
+  {
+   "title": "Starters",
+   "items": [
+    {
+     "name": "Paneer Tikka",
+     "price": 210,
+     "dine": 220
+    },
+    {
+     "name": "Hara Bhara Kabab",
+     "price": 170,
+     "dine": 180
+    },
+    {
+     "name": "Dahi Kabab",
+     "price": 170,
+     "dine": 180
+    },
+    {
+     "name": "Crispy Corn",
+     "price": 160,
+     "dine": 170
+    },
+    {
+     "name": "Spring Roll",
+     "price": 150,
+     "dine": 160
+    },
+    {
+     "name": "Masala Papad",
+     "price": 30,
+     "dine": 45
+    },
+    {
+     "name": "Fried Papad",
+     "price": 25,
+     "dine": 25
+    },
+    {
+     "name": "Roasted Papad",
+     "price": 12,
+     "dine": 20
+    }
+   ]
+  },
+  {
+   "title": "Paneer",
+   "items": [
+    {
+     "name": "Mutter Paneer",
+     "price": 180,
+     "dine": 200
+    },
+    {
+     "name": "Shahi Paneer",
+     "price": 190,
+     "dine": 210
+    },
+    {
+     "name": "Paneer Butter Masala",
+     "price": 190,
+     "dine": 210
+    },
+    {
+     "name": "Kadhai Paneer",
+     "price": 190,
+     "dine": 210
+    },
+    {
+     "name": "Paneer Punjabi Masala",
+     "price": 190,
+     "dine": 210
+    },
+    {
+     "name": "Paneer Hyderabadi",
+     "price": 210,
+     "dine": 230
+    },
+    {
+     "name": "Paneer Kaju Masala",
+     "price": 210,
+     "dine": 230
+    }
+   ]
+  },
+  {
+   "title": "Special sabji",
+   "items": [
+    {
+     "name": "Chana Masala",
+     "price": 140,
+     "dine": 170
+    },
+    {
+     "name": "Amritsari Chole",
+     "price": 160,
+     "dine": 170
+    },
+    {
+     "name": "Dum Aloo",
+     "price": 180,
+     "dine": 200
+    },
+    {
+     "name": "Malai Kofta",
+     "price": 180,
+     "dine": 200
+    },
+    {
+     "name": "Veg Kofta",
+     "price": 180,
+     "dine": 200
+    },
+    {
+     "name": "Mushroom Masala",
+     "price": 190,
+     "dine": 210
+    },
+    {
+     "name": "Kaju Curry",
+     "price": 200,
+     "dine": 220
+    }
+   ]
+  },
+  {
+   "title": "Sabji",
+   "items": [
+    {
+     "name": "Bhindi Masala",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Baingan Bharta",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Gobhi Aloo",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Kadhi Pakoda",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Aloo Jeera",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Mix Veg",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Sev Tomato",
+     "price": 140,
+     "dine": 160
+    }
+   ]
+  },
+  {
+   "title": "Dal",
+   "items": [
+    {
+     "name": "Dal Fry",
+     "price": 115,
+     "dine": 130
+    },
+    {
+     "name": "Dal Jaini",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Dal Green Chilli",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Dal Double Tadka",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Dal Tadka Jaini",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Dal Green Chilli Tadka",
+     "price": 140,
+     "dine": 160
+    },
+    {
+     "name": "Dal Makhani",
+     "price": 160,
+     "dine": 180
+    }
+   ]
+  },
+  {
+   "title": "Tandoor",
+   "items": [
+    {
+     "name": "Tawa Roti",
+     "price": 10,
+     "dine": 15
+    },
+    {
+     "name": "Tandoori Roti",
+     "price": 10,
+     "dine": 15
+    },
+    {
+     "name": "Tawa Roti with Butter",
+     "price": 15,
+     "dine": 20
+    },
+    {
+     "name": "Tandoori Roti with Butter",
+     "price": 15,
+     "dine": 20
+    },
+    {
+     "name": "Missi Roti",
+     "price": 25,
+     "dine": 30
+    },
+    {
+     "name": "Plain Naan",
+     "price": 30,
+     "dine": 30
+    },
+    {
+     "name": "Butter Naan",
+     "price": 40,
+     "dine": 45
+    },
+    {
+     "name": "Garlic Naan",
+     "price": 70,
+     "dine": 85
+    },
+    {
+     "name": "Aloo Paratha",
+     "price": 40,
+     "dine": 75
+    },
+    {
+     "name": "Lachha Paratha",
+     "price": 40,
+     "dine": 45
+    },
+    {
+     "name": "Stuffed Veg Paratha",
+     "price": 65,
+     "dine": 75
+    },
+    {
+     "name": "Onion Paratha",
+     "price": 65,
+     "dine": 75
+    },
+    {
+     "name": "Aloo Pyaaz Paratha",
+     "price": 65,
+     "dine": 75
+    },
+    {
+     "name": "Stuffed Kulcha",
+     "price": 65,
+     "dine": 75
+    }
+   ]
+  },
+  {
+   "title": "Rice",
+   "items": [
+    {
+     "name": "Plain Rice",
+     "price": 90,
+     "dine": 100
+    },
+    {
+     "name": "Jeera Rice",
+     "price": 100,
+     "dine": 120
+    },
+    {
+     "name": "Butter Khichdi",
+     "price": 120,
+     "dine": 140
+    },
+    {
+     "name": "Veg Pulao",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Veg Biryani with Raita",
+     "price": 160,
+     "dine": 180
+    }
+   ]
+  },
+  {
+   "title": "Chinese",
+   "items": [
+    {
+     "name": "Hakka Noodles",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Veg Noodles",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Schezwan Noodles",
+     "price": 145,
+     "dine": 160
+    },
+    {
+     "name": "Veg Fried Rice",
+     "price": 130,
+     "dine": 150
+    },
+    {
+     "name": "Schezwan Rice",
+     "price": 145,
+     "dine": 160
+    },
+    {
+     "name": "Veg Kothey",
+     "price": 160,
+     "dine": 180
+    },
+    {
+     "name": "Veg Manchurian Gravy",
+     "price": 160,
+     "dine": 180
+    },
+    {
+     "name": "Veg Manchurian Dry",
+     "price": 170,
+     "dine": 190
+    },
+    {
+     "name": "Chilli Paneer Gravy",
+     "price": 190,
+     "dine": 210
+    },
+    {
+     "name": "Chilli Paneer Dry",
+     "price": 200,
+     "dine": 220
+    }
+   ]
+  },
+  {
+   "title": "Soup and salad",
+   "items": [
+    {
+     "name": "Cream of Tomato Soup",
+     "price": 70,
+     "dine": 80
+    },
+    {
+     "name": "Hot n Sour Soup",
+     "price": 70,
+     "dine": 80
+    },
+    {
+     "name": "Green Salad",
+     "price": 50,
+     "dine": 60
+    },
+    {
+     "name": "Kachumber Salad",
+     "price": 50,
+     "dine": 60
+    }
+   ]
+  },
+  {
+   "title": "Raita and drinks",
+   "items": [
+    {
+     "name": "Plain Curd",
+     "price": 60,
+     "dine": 80
+    },
+    {
+     "name": "Veg Raita",
+     "price": 70,
+     "dine": 80
+    },
+    {
+     "name": "Boondi Raita",
+     "price": 70,
+     "dine": 80
+    },
+    {
+     "name": "Tadka Raita",
+     "price": 80,
+     "dine": 90
+    },
+    {
+     "name": "Fruit Raita",
+     "price": 125,
+     "dine": 140
+    },
+    {
+     "name": "Butter Milk (Chhanch)",
+     "price": 30,
+     "dine": 35
+    },
+    {
+     "name": "Sweet Lassi",
+     "price": 60,
+     "dine": 60
+    }
+   ]
+  },
+  {
+   "title": "Sweets",
+   "items": [
+    {
+     "name": "Rasgulla (2 pcs)",
+     "price": 50,
+     "dine": 75
+    },
+    {
+     "name": "Gulab Jamun (2 pcs)",
+     "price": 50,
+     "dine": 75
+    },
+    {
+     "name": "Kheer",
+     "price": 50,
+     "dine": 75
+    },
+    {
+     "name": "Rasmalai",
+     "price": 60,
+     "dine": 80
+    }
+   ]
+  }
+ ]
+}
