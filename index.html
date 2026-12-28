@@ -54,16 +54,20 @@ main{z-index:0}
 <script>
 const PHONE="8982003335";   // change to your full 10-digit number
 const Y='"Yatra One",serif', A='"Alfa Slab One",serif';
-// id, title, subtitle, background, card, text, accent, text on accent, title colour, section heading, price, font, corner, border, confetti colours
-const THEMES=[
-["G","वृंदावन","Sardi ki raat, garam khana 🔥","linear-gradient(#1b1030,#4a1c24 60%,#a8441c) fixed","#1a0b10","#fff1dc","#ffb347","#2a1008","#ffb347","#ffb347","#ffd98a",Y,"18px","1px solid #ffb34766"],
-["A","वृंदावन","VRINDAVAN DHABA · ★ शुद्ध शाकाहारी ★","#0b5d66","#fff4d6","#3a1400","#d7261e","#fff","#ffe27a","#d7261e","#3a1400",Y,"14px","3px solid #d7261e"],
-["B","वृंदावन","Vrindavan · Desi khana, dil se","#ead9bb","#f6ead3","#3b2416","#9c3d1e","#fff","#9c3d1e","#9c3d1e","#3b2416",Y,"18px","1px solid #9c3d1e55"],
+// id, title, subtitle, background, card, text, accent, text on accent, title colour, section heading, price, font, corner, border, confetti coloursconst THEMES=[
+["G","वृंदावन ढाबा","Sardi ki raat, garam khana 🔥","linear-gradient(#1b1030,#4a1c24 60%,#a8441c) fixed","#1a0b10","#fff1dc","#ffb347","#2a1008","#ffb347","#ffb347","#ffd98a",Y,"18px","1px solid #ffb34766"],
+["A","वृंदावन ढाबा","VRINDAVAN DHABA · ★ शुद्ध शाकाहारी ★","#0b5d66","#fff4d6","#3a1400","#d7261e","#fff","#ffe27a","#d7261e","#3a1400",Y,"14px","3px solid #d7261e"],
+["B","वृंदावन ढाबा","Vrindavan · Desi khana, dil se","#ead9bb","#f6ead3","#3b2416","#9c3d1e","#fff","#9c3d1e","#9c3d1e","#3b2416",Y,"18px","1px solid #9c3d1e55"],
 ["C","VRINDAVAN\nDHABA","गरमा गरम खाना","#0d0f1a","#141829","#f4f1ea","#ffc53d","#17120a","#fff","#ffc53d","#ffc53d",A,"16px","2px solid #5ef2d6"],
-["D","वृंदावन","VRINDAVAN · PURE VEG","#0f3b2e","#123f32","#f6ecd2","#d6ad55","#0f3b2e","#e8c476","#e8c476","#f6ecd2",Y,"6px","1px solid #d6ad55"],
+["D","वृंदावन ढाबा","VRINDAVAN Dhaba· PURE VEG","#0f3b2e","#123f32","#f6ecd2","#d6ad55","#0f3b2e","#e8c476","#e8c476","#f6ecd2",Y,"6px","1px solid #d6ad55"],
 ["E","Alvida 2026\nSwagat 2027","Vrindavan Dhaba","#0b0f33","#161b4a","#fff","#ffd56a","#0b0f33","#ffd56a","#ff8fb8","#ffd56a",Y,"18px","0",["#fff","#ffd56a","#5ee7ff","#ff5c93"]],
 ["F","साल का आखिरी पन्ना","Vrindavan Dhaba","#c92a2a","#fffdf6","#222","#222","#fff","#222","#c92a2a","#222",A,"8px","0"],
-["H","BYE BYE\n2026!","Last party, best khana · Vrindavan","#fff4f8","#fff","#2b1250","#6a22c9","#fff","#6a22c9","#d81b60","#2b1250",A,"18px","2px solid #2b1250",["#ff5c93","#ffc53d","#22c7b8","#6a22c9"]]];
+["H","BYE BYE\n2026!","Last party, best khana · Vrindavan","#fff4f8","#fff","#2b1250","#6a22c9","#fff","#6a22c9","#d81b60","#2b1250",A,"18px","2px solid #2b1250",["#ff5c93","#ffc53d","#22c7b8","#6a22c9"]],
+["I","The Vrindavan Times","Breaking: whole city found hungry before midnight","#f3f1ea","#f3f1ea","#171717","#171717","#fff","#171717","#171717","#171717",Y,"0","2px solid #171717"],
+["J","Flight to 2027","Now boarding: your in-flight feast","#0b4f8a","#fff","#10233a","#ffd23f","#10233a","#fff","#10233a","#10233a",A,"14px","0"],
+["K","Eat your way to midnight","A countdown of delicious things","#3b0a24","#4d1431","#fff1d6","#ffcb5c","#3b0a24","#ffcb5c","#ffcb5c","#fff1d6",Y,"8px","0"]
+];
+
 const VARS=["bg","card","ink","accent","on","title","head","price","font","round","line"];
 const $=id=>document.getElementById(id);
 let data, current=0, mode="dine";
